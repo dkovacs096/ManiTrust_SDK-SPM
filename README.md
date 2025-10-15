@@ -1,0 +1,1 @@
+# ManiTrust_SDK-SPM
